@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-qa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "teste:abrir": "cypress open",
+    "teste:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.0"
+  }
+}
